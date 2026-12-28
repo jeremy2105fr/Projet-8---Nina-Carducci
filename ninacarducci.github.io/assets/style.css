@@ -474,6 +474,8 @@ footer a { color: #174e5b; }
     html { scroll-padding-top: 170px; }
     .top-header { padding-inline: 0; }
     .top-header .nav li { padding-inline: 2px; }
+    .top-header .nav li:first-child { flex: 0 0 auto; }
+    .top-header .nav li:first-child a { white-space: nowrap; }
     .top-header .nav ul { flex-wrap: wrap; align-items: center; }
     .nav-pills .nav-link { padding-inline: .65rem; }
     .playback { width: 32px; height: 32px; }
